@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест для альянса</title>
+</head>
+<body>
+    <h1>Тест от Димы Качана</h1>
+    <p>считаешь ли ты Импера сексуальным?</p>
+    <button onclick="scare()">о да</button>
+    
+    <script>
+        function scare() {
+            //  window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+            
+        }
+    </script>
+</body>
+</html>
